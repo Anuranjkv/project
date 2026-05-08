@@ -1,0 +1,17 @@
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>  
+    <h2>Login</h2>
+    <form method="post">
+        {% csrf_token %}
+        <div>Username: <input type="text" name="username" id="username"></div>
+        {{ form.username }}
+        <div>Password:<input type="password" name="password"></div>
+        {{ form.password}}
+        <button type="submit">Login</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
